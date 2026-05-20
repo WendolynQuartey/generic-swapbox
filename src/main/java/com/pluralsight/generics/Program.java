@@ -9,5 +9,13 @@ public class Program {
         System.out.println(words.describe());
         words.swap();
         System.out.println(words.describe());
+
+        System.out.println(scores.describe());
+        scores.swap();
+        System.out.println(scores.describe());
+
+        System.out.println(prices.describe());
+        prices.swap();
+        System.out.println(prices.describe());
     }
 }

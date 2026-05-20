@@ -30,7 +30,7 @@ public class SwapBox<T> {
     public void swap() {
             T temp = this.leftItem;
             this.leftItem = this.rightItem;
-            this.rightItem = this.leftItem;
+            this.rightItem = temp;
     }
 
     public String describe() {
