@@ -6,16 +6,14 @@ public class Program {
         SwapBox<Integer> scores = new SwapBox<>(85, 92);
         SwapBox<Double> prices = new SwapBox<>(4.99, 9.49);
 
-        System.out.println(words.describe());
-        words.swap();
-        System.out.println(words.describe());
-
-        System.out.println(scores.describe());
-        scores.swap();
-        System.out.println(scores.describe());
-
-        System.out.println(prices.describe());
-        prices.swap();
-        System.out.println(prices.describe());
+        displayBox("Words", words);
+        displayBox("Scores", scores);
+        displayBox("Prices", prices);
+    }
+    public static <T> void displayBox(String label, SwapBox<T> box) {
+        // TODO: print the label and the result of box.describe()
+        System.out.println(label + " before swap: " + box.describe());
+        box.swap();
+        System.out.println(label + " after swap: " +box.describe());
     }
 }
