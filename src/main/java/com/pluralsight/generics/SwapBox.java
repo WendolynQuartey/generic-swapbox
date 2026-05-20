@@ -36,4 +36,23 @@ public class SwapBox<T> {
     public String describe() {
        return "Left: " + this.leftItem + ", Right: " + this.rightItem;
     }
+
+    public boolean itemsMatch() {
+        return this.rightItem == this.leftItem;
+    }
+
+    public boolean contains(T item) {
+        if (item instanceof String) {
+            String stringItem = (String) item;
+            if (this.rightItem instanceof String) {
+                String rightString = (String) rightItem;
+                return rightString.contains(stringItem);
+
+            } else if (this.leftItem instanceof String) {
+                String leftString = (String) leftItem;
+                return leftString.contains(stringItem);
+            }
+        }
+        return false;
+    }
 }
